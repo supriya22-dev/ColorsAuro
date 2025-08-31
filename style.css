@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+#parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+}
+#heading{
+    font-size: 50px;
+    background: linear-gradient(rgba(236, 10, 10, 0.932),yellow,green,blue,black,rgb(206, 13, 500),red);
+    color: transparent;
+    background-clip: text;
+}
+#area{
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 10px;
+}
+#download-btn{
+    height: 42px;
+    width: fit-content;
+    padding: 10px;
+    font-size: 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#child4{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+    row-gap: 10px;
+}
+#bgcolor,#textcolor,#bgimage,#fonts{
+    height: 200px;
+    width: 260px;
+    border: 1px solid black;
+    display: flex;
+    row-gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#area{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.btn{
+    cursor: pointer;
+    height: 35px;
+    width: 35px;
+    border: none;
+    border-radius: 50%;
+}
+span{
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+#direction{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+    
+
+
+    
+}
